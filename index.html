@@ -1,0 +1,160 @@
+<html>
+<head>
+    <title>Help & FAQ</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            margin-bottom: 10px;
+        }
+        .faq {
+            background: white;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 2px 2px 10px gray;
+        }
+
+        .question {
+            font-weight: bold;
+        }
+
+        .answer {
+            display: none;
+            margin-top: 10px;
+            color: #333;
+        }
+
+        .faq:hover {
+            background: #f1f1f1;
+        }
+    </style>
+
+    <script>
+        function showAnswer(id) {
+            var ans = document.getElementById(id);
+
+            if (ans.style.display === "block") {
+                ans.style.display = "none";
+            } else {
+                ans.style.display = "block";
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1>Help & FAQ 💬</h1>
+
+    <div class="container">
+ <input type="text" id="search" onkeyup="searchFAQ()" placeholder="Search here...">
+        <div class="faq" onclick="showAnswer('a1')">
+            <div class="question">1. What is this website?</div>
+            <div class="answer" id="a1">
+                This website helps users with information and support services.
+            </div>
+        </div>
+
+        <div class="faq" onclick="showAnswer('a2')">
+            <div class="question">2. How to create account?</div>
+            <div class="answer" id="a2">
+                Click on Sign Up button and fill your details.
+            </div>
+        </div>
+
+        <div class="faq" onclick="showAnswer('a3')">
+            <div class="question">3. Forgot password?</div>
+            <div class="answer" id="a3">
+                Click on Forgot Password and reset your password.
+            </div>
+        </div>
+
+        <div class="faq" onclick="showAnswer('a4')">
+            <div class="question">4. How to contact support?</div>
+            <div class="answer" id="a4">
+                You can contact via email or website contact form.
+            </div>
+        </div>
+
+        <div class="faq" onclick="showAnswer('a5')">
+            <div class="question">5. Refund time?</div>
+            <div class="answer" id="a5">
+                Refund takes around 5 to 10 days.
+            </div>
+            
+        </div>
+<div class="faq" onclick="showAnswer('a6')">
+    <div class="question">6. Is this website free?</div>
+    <div class="answer" id="a6">
+        Yes, basic features are free to use.
+    </div>
+</div>
+
+<div class="faq" onclick="showAnswer('a7')">
+    <div class="question">7. Can I use this on mobile?</div>
+    <div class="answer" id="a7">
+        Yes, the website works on mobile browsers.
+    </div>
+</div>
+
+<div class="faq" onclick="showAnswer('a8')">
+    <div class="question">8. How to update profile?</div>
+    <div class="answer" id="a8">
+        Go to settings and click on edit profile.
+    </div>
+</div>
+
+<div class="faq" onclick="showAnswer('a9')">
+    <div class="question">9. Is my data safe?</div>
+    <div class="answer" id="a9">
+        Yes, your data is securely stored and protected.
+    </div>
+</div>
+
+<div class="faq" onclick="showAnswer('a10')">
+    <div class="question">10. Can I delete my account?</div>
+    <div class="answer" id="a10">
+        Yes, you can delete your account from settings.
+    </div>
+</div>
+
+<div class="faq" onclick="showAnswer('a11')">
+    <div class="question">11. How to change password?</div>
+    <div class="answer" id="a11">
+        Go to account settings and choose change password.
+    </div>
+</div>
+
+<div class="faq" onclick="showAnswer('a12')">
+    <div class="question">12. Do you provide customer support?</div>
+    <div class="answer" id="a12">
+        Yes, support is available via email and chat.
+    </div>
+</div>
+    </div>
+
+</body>
+</html>
